@@ -1,11 +1,16 @@
 # pi cell actions
 
+> [!IMPORTANT]
+> **Archived.** This repo is read-only and won't get updates. The code was never optimized for
+> speed, so long sessions and large tables may feel slow. Its successor lives in a larger extension of
+> mine that isn't public yet.
+
 A dump of one extension from my personal [pi](https://www.npmjs.com/package/@earendil-works/pi-coding-agent)
 extensions. It makes the fullscreen chat feel less read-only: copies come from the source text, tables
 select like a spreadsheet, and every message gets a small action menu.
 
-It's free to use as is, or to clone and change. It isn't a maintained package, so I don't plan to take
-issues or keep it working across pi releases.
+It's free to use as is, or to clone and change. It isn't a maintained package, so it takes no issues
+and won't be kept working across pi releases.
 
 ## What it does
 
